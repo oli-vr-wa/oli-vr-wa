@@ -25,5 +25,5 @@ Senior Full-Stack & Backend Software Engineer based in Perth, Australia, with **
 ---
 
 ### 📫 Connect
-* **LinkedIn:** [linkedin.com/in/your-linkedin](https://linkedin.com/in/your-linkedin)
+* **LinkedIn:** [linkedin.com/in/your-linkedin](https://linkedin.com/in/oliver-valido-ramos-122598ba/)
 * **Location:** Perth, Western Australia (Open to Perth-based & remote roles across Australia)
